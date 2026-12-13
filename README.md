@@ -1,6 +1,8 @@
 # Token Launch Radar
 
-<!-- TODO(要確認): make.funのバッジ3つをここに入れる。正確なバッジURLと必須文言は、提出前にmake.funの要件表示で確認すること。リポジトリ作成後は owner / repo が決まるため、その時点で差し替える。 -->
+[![make.fun bounty](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![entry rank](https://make.fun/badge/token-radar-01/chippluka/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![entry reward](https://make.fun/badge/token-radar-01/chippluka/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
 
 A dashboard that ranks protocols which record no token yet by the implied value of a possible launch, using only the sealed DefiLlama snapshot supplied for the competition. Each ranked protocol also carries a concrete five-step farm plan.
 
